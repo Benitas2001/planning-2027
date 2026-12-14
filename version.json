@@ -1,6 +1,6 @@
 {
-  "code": 10,
-  "name": "2.5",
+  "code": 11,
+  "name": "2.6",
   "apk": "planning-2027.apk",
-  "notes": "Version de test des mises à jour automatiques."
+  "notes": "Les événements ajoutés par d'autres personnes dans un agenda partagé ne s'affichent plus."
 }
